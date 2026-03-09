@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% block title %}About - NoteNest{% endblock %}
+
+{% block content %}
+<style>
+body {
+  overflow: hidden !important;
+}
+.about-card {
+  max-width: 500px;
+  width: 100%;
+  border-radius: 16px;
+  padding: 25px;
+}
+@media (max-width: 500px) {
+  .about-card {
+    padding: 15px;
+  }
+}
+</style>
+
+<div class="container d-flex justify-content-center align-items-center" style="min-height:80vh;">
+
+<div class="card shadow-lg border-0 about-card">
+
+    <div class="text-center mb-3">
+        <h1 class="fw-bold" style="font-size:1.5rem;">
+            <i class="fas fa-info-circle text-primary me-2"></i>About NoteNest
+        </h1>
+    </div>
+
+    <h5 style="font-size:1rem;">
+        <i class="fas fa-feather-alt me-2 text-primary"></i>Welcome
+    </h5>
+
+    <p style="font-size:0.9rem;">
+        NoteNest is a powerful and user-friendly Flask application for creating, editing, and managing your personal notes.
+    </p>
+
+    <h5 style="font-size:1rem;">
+        <i class="fas fa-star me-2 text-primary"></i>Key Features
+    </h5>
+
+    <ul style="font-size:0.85rem;">
+        <li><strong>User Auth</strong> - Secure registration and login</li>
+        <li><strong>Personal Notes</strong> - Create, view, update, delete</li>
+        <li><strong>Search</strong> - Find notes quickly</li>
+        <li><strong>Modern UI</strong> - Bootstrap 5 design</li>
+    </ul>
+
+    <h5 style="font-size:1rem;">
+        <i class="fas fa-code me-2 text-primary"></i>Technology
+    </h5>
+
+    <ul style="font-size:0.85rem;">
+        <li><strong>Backend</strong> - Flask</li>
+        <li><strong>Database</strong> - SQLite</li>
+        <li><strong>Frontend</strong> - HTML, CSS, JS</li>
+    </ul>
+
+    <div class="text-center mt-3">
+        <a href="{{ url_for('home') }}" class="btn btn-primary px-4">
+            <i class="fas fa-home me-2"></i>Go to Home
+        </a>
+    </div>
+
+</div>
+
+</div>
+
+{% endblock %}
+
